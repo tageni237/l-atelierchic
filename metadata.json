@@ -1,0 +1,6 @@
+{
+  "name": "L'Atelier Chic - Boutique & Styliste IA",
+  "description": "Une boutique de prêt-à-porter de créateurs avec un conseiller de mode personnel intelligent, propulsé par l'IA Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
